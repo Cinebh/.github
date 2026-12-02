@@ -17,3 +17,9 @@ Start the backend first, then the frontend:
 
 1. [Backend setup](https://github.com/Cinebh/cinebh-backend#readme)
 2. [Frontend setup](https://github.com/Cinebh/cinebh-frontend#readme)
+
+## Database diagram
+
+![Cinebh ERD](https://raw.githubusercontent.com/Cinebh/.github/main/profile/erd.png)
+
+[Open interactive diagram](https://dbdiagram.io/d/Cinebh-6aee162d7ded3580fad2c93f)
