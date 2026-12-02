@@ -7,10 +7,13 @@ ticketing and management application.
 
 | Repository | Purpose | Technologies |
 | --- | --- | --- |
-| [Frontend](https://github.com/Cinebh/cinebh-frontend) | Web application and full-stack startup | React, TypeScript, Vite |
-| [Backend](https://github.com/Cinebh/cinebh-backend) | REST API and database | Java, Spring Boot, PostgreSQL |
+| [Frontend](https://github.com/Cinebh/cinebh-frontend) | Web application | React, TypeScript, Vite |
+| [Backend](https://github.com/Cinebh/cinebh-backend) | REST API, database and image storage | Java, Spring Boot, PostgreSQL, MinIO |
 
-## Setup and Deployment
+## Setup
 
-Follow the [Setup and Deployment Guide](https://github.com/Cinebh/cinebh-frontend#readme)
-to configure and run the complete application.
+Each repository has its own Docker configuration and setup instructions.
+Start the backend first, then the frontend:
+
+1. [Backend setup](https://github.com/Cinebh/cinebh-backend#readme)
+2. [Frontend setup](https://github.com/Cinebh/cinebh-frontend#readme)
